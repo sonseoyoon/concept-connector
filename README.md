@@ -1,4 +1,4 @@
-# Concept Connector (Academic Literature)
+# Concept Connector 
 
 This project explores how two research topics are conceptually connected by building a **topic co-occurrence graph** from academic literature and finding the most meaningful paths between them.
 
@@ -73,3 +73,4 @@ pip install -r requirements.txt
 ```
 ### 2. Run 
 python main.py
+
